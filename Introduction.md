@@ -1,0 +1,1 @@
+This is the User Manual for the MERN books app. The purpose of this wiki page is usability of the app for the client.
